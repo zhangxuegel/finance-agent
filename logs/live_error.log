@@ -171,3 +171,5 @@
 2026-11-30 20:31:49 [cloud_sync] eod+1 fills+0 → {'sb_shadow_eod': 1, 'sb_shadow_fills': 0}
 2026-12-02 05:02:04 [stage_fatal] stage_match: KeyError 'D'
 2026-12-02 05:02:24 [cloud_sync] eod+1 fills+0 → {'sb_shadow_eod': 1, 'sb_shadow_fills': 0}
+2026-12-03 09:28:54 [stage_fatal] stage_match: KeyError 'D'
+2026-12-03 09:30:16 [cloud_sync] eod+1 fills+0 → {'sb_shadow_eod': 1, 'sb_shadow_fills': 0}
