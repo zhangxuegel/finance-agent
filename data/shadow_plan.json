@@ -1,11 +1,11 @@
 {
- "prev_date": "2026-12-24",
+ "prev_date": "2026-12-25",
  "light": "red",
  "gate_extras": {
-  "newest": 0.000749,
+  "newest": -0.00699,
   "worst5": -0.008118,
-  "hi60": 4.515,
-  "latest": 4.006,
+  "hi60": 4.432,
+  "latest": 3.978,
   "recovered": false
  },
  "defense": true,
@@ -26,7 +26,7 @@
   "D": {
    "510300": 1.0,
    "159915": 1.0,
-   "513500": 1.0,
+   "513500": 0.0,
    "518880": 1.0
   }
  },
@@ -46,19 +46,19 @@
  ],
  "race_pending": true,
  "target_weights": {
-  "weight_a": 0.2,
-  "weight_b": 0.15,
-  "c_buffer": 0.0
+  "weight_a": 0.18,
+  "weight_b": 0.135,
+  "c_buffer": 0.1
  },
- "trade_date": "2026-12-25",
+ "trade_date": "2026-12-29",
  "mode": {
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "mode": "live",
   "reason": "",
-  "ts": "2026-12-25 23:15:43"
+  "ts": "2026-12-29 02:13:42"
  },
  "engine_gate": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "defense": true,
   "light": "red",
   "crash_gate": true
