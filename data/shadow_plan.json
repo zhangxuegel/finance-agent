@@ -1,11 +1,11 @@
 {
- "prev_date": "2026-12-28",
+ "prev_date": "2026-12-30",
  "light": "red",
  "gate_extras": {
-  "newest": -0.00176,
-  "worst5": -0.008118,
-  "hi60": 4.432,
-  "latest": 3.971,
+  "newest": 0.011033,
+  "worst5": -0.00699,
+  "hi60": 4.389,
+  "latest": 4.032,
   "recovered": false
  },
  "defense": true,
@@ -50,15 +50,15 @@
   "weight_b": 0.135,
   "c_buffer": 0.1
  },
- "trade_date": "2026-12-30",
+ "trade_date": "2026-12-31",
  "mode": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "mode": "live",
   "reason": "",
-  "ts": "2026-12-30 23:36:39"
+  "ts": "2026-12-31 23:48:19"
  },
  "engine_gate": {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "defense": true,
   "light": "red",
   "crash_gate": true
